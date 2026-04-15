@@ -28,13 +28,13 @@ const projects = [
     color: 'border-chart-1'
   },
   {
-    title: '🚕 Uber Fare Prediction',
-    description: 'A machine learning regression model that predicts Uber fare prices based on various factors like distance, time, location, and weather conditions to provide accurate fare estimates.',
-    image: uberFareImage,
-    link: 'https://github.com/mr-akash12/Uber-Fare-Prediction-Machine-Learning-Regression-Model.git',
-    category: 'Python',
-    tags: ['Scikit-learn', 'Regression', 'Feature Engineering', 'ML'],
-    color: 'border-secondary'
+    title: '🍔 Food Delivery Business Intelligence',
+    description: 'A comprehensive business intelligence project analyzing food delivery data to uncover customer behavior patterns, peak ordering times, and revenue trends. Built interactive dashboards for operational insights and strategic decision-making.',
+    image: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&auto=format&fit=crop&q=60',
+    link: 'https://github.com/mr-akash12/food-delivery-business-intelligence.git',
+    category: 'Python | BI',
+    tags: ['Python', 'Pandas', 'Data Analysis', 'Business Intelligence'],
+    color: 'border-chart-1'
   },
   {
     title: '🛍️ Customer Segmentation Analysis',
@@ -74,13 +74,13 @@ const projects = [
     color: 'border-secondary'
   },
   {
-    title: '🍔 Food Delivery Business Intelligence',
-    description: 'A comprehensive business intelligence project analyzing food delivery data to uncover customer behavior patterns, peak ordering times, and revenue trends. Built interactive dashboards for operational insights and strategic decision-making.',
-    image: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&auto=format&fit=crop&q=60',
-    link: 'https://github.com/mr-akash12/food-delivery-business-intelligence.git',
-    category: 'Python | BI',
-    tags: ['Python', 'Pandas', 'Data Analysis', 'Business Intelligence'],
-    color: 'border-chart-1'
+    title: '🚕 Uber Fare Prediction',
+    description: 'A machine learning regression model that predicts Uber fare prices based on various factors like distance, time, location, and weather conditions to provide accurate fare estimates.',
+    image: uberFareImage,
+    link: 'https://github.com/mr-akash12/Uber-Fare-Prediction-Machine-Learning-Regression-Model.git',
+    category: 'Python',
+    tags: ['Scikit-learn', 'Regression', 'Feature Engineering', 'ML'],
+    color: 'border-secondary'
   }
 ];
 
