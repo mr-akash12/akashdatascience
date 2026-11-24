@@ -5,8 +5,39 @@ import { Button } from '@/components/ui/button';
 import ProjectCard from '@/components/ProjectCard';
 import emailSpamImage from '@/assets/email-spam.jpg';
 import uberFareImage from '@/assets/uber-fare.png';
+import enterpriseAssistantImage from '@/assets/enterprise-ai-assistant.png';
+import medicalRagImage from '@/assets/medical-rag-chatbot.png';
+import paymentFraudImage from '@/assets/payment-fraud-risk-scoring.png';
 
 const projects = [
+  {
+    title: 'Enterprise AI Knowledge Assistant',
+    description: 'A private, locally run RAG assistant that answers questions from enterprise documents with source-backed responses.',
+    image: enterpriseAssistantImage,
+    link: 'https://github.com/mr-akash12/enterprise-ai-assistant.git',
+    category: 'Generative AI | RAG | LLM',
+    tags: ['Python', 'RAG', 'ChromaDB', 'Ollama', 'Streamlit'],
+    color: 'border-primary'
+  },
+  {
+    title: 'Medical RAG Chatbot',
+    description: 'A document-based medical Q&A chatbot that retrieves passages from a reference PDF and generates context-aware answers.',
+    image: medicalRagImage,
+    link: 'https://github.com/mr-akash12/Medical-RAG-Chatbot.git',
+    category: 'Generative AI | NLP | Healthcare AI',
+    tags: ['Python', 'RAG', 'LangChain', 'Pinecone', 'Ollama'],
+    color: 'border-chart-1',
+    note: 'Educational prototype only; not for diagnosis, treatment, or clinical decision-making.'
+  },
+  {
+    title: 'Payment Fraud Detection & Risk Scoring',
+    description: 'An end-to-end machine-learning app for fraud prediction and transaction risk scoring, with an interactive analytics dashboard.',
+    image: paymentFraudImage,
+    link: 'https://github.com/mr-akash12/payment-fraud-detection-risk-scoring.git',
+    category: 'Machine Learning | FinTech',
+    tags: ['Python', 'scikit-learn', 'Streamlit', 'Risk Scoring', 'Fraud Analytics'],
+    color: 'border-chart-4'
+  },
   {
     title: '🧑‍💼 Employee Attrition Analysis',
     description: 'Analyzed 14,999 employee records to uncover attrition drivers. Created a Random Forest classifier achieving 97% accuracy after balancing the dataset. Designed 8 dynamic KPIs in Power BI and deployed an interactive dashboard via Streamlit for real-time attrition monitoring.',
@@ -105,7 +136,7 @@ export default function Projects() {
             Featured Projects
           </p>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Here are some of the data analysis projects I've worked on.
+            Selected work across generative AI, machine learning, and data science.
           </p>
         </motion.div>
 
@@ -113,7 +144,7 @@ export default function Projects() {
           <AnimatePresence>
             {displayedProjects.map((project, index) => (
               <motion.div
-                key={index}
+                key={project.title}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -20 }}

@@ -10,6 +10,7 @@ interface ProjectCardProps {
   image: string;
   link: string;
   website?: string;
+  note?: string;
   tags: string[];
   category: string;
   color: string;
@@ -21,6 +22,7 @@ export default function ProjectCard({
   image,
   link,
   website,
+  note,
   tags,
   category,
   color,
@@ -54,6 +56,12 @@ export default function ProjectCard({
 
         <CardContent className="space-y-4">
           <CardDescription className="line-clamp-3">{description}</CardDescription>
+
+          {note && (
+            <p className="border-l-2 border-primary pl-3 text-xs text-muted-foreground">
+              {note}
+            </p>
+          )}
 
           <div className="flex flex-wrap gap-2">
             {tags.map((tag) => (
