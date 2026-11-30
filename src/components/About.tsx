@@ -63,23 +63,21 @@ export default function About() {
             <Card className="p-8 h-full bg-card/50 backdrop-blur border-border hover:border-primary transition-all duration-300">
               <h3 className="text-3xl font-bold text-foreground mb-6">My Journey</h3>
               <p className="text-muted-foreground mb-4 leading-relaxed">
-                I'm a Junior Data Scientist skilled in SQL, Python, Excel, Power BI, and Machine Learning.
-                I specialize in data cleaning, feature engineering, exploratory data analysis (EDA), 
-                and time series forecasting. With hands-on experience at Cognifyz Technologies, 
-                I developed regression models on 200,000+ rows and delivered pricing strategy 
-                recommendations that improved fare prediction accuracy by 42%.
+                I'm a Data Scientist at SSL Infotech, developing AI-powered solutions with machine learning,
+                LLMs, prompt engineering, and vector databases. My work also includes model evaluation and
+                exploratory data analysis, supported by hands-on skills in SQL and Python.
               </p>
               <p className="text-muted-foreground mb-6 leading-relaxed">
-                I hold a B.Tech in Computer Science from Gandhi Engineering College (CGPA: 7.6/10) 
-                and am certified by Google and IBM in Data Analytics and Machine Learning. 
-                I'm passionate about building interactive dashboards and generating actionable 
-                insights that support data-driven business decisions.
+                Earlier, I worked as a Data Analyst Intern at Cognifyz Technologies, processing 64K+ records
+                across six data sources. I hold a B.Tech in Computer Science from Gandhi Engineering College
+                (2025) and Google and IBM certifications in data analytics and machine learning.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <h4 className="text-lg font-semibold text-foreground mb-3">Resumes</h4>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <Button
                   asChild
                   size="lg"
-                  className="bg-gradient-to-r from-primary to-accent hover:opacity-90"
+                  className="w-full bg-gradient-to-r from-primary to-accent hover:opacity-90"
                 >
                   <a
                     href="/Akash_Kumar_Nayak_Data_Analyst.pdf"
@@ -93,7 +91,7 @@ export default function About() {
                 <Button
                   asChild
                   size="lg"
-                  className="bg-gradient-to-r from-[hsl(152,60%,35%)] to-[hsl(152,60%,15%)] hover:from-[hsl(152,60%,40%)] hover:to-[hsl(152,60%,20%)] text-white"
+                  className="w-full bg-gradient-to-r from-[hsl(152,60%,35%)] to-[hsl(152,60%,15%)] hover:from-[hsl(152,60%,40%)] hover:to-[hsl(152,60%,20%)] text-white"
                 >
                   <a
                     href="/Akash_Kumar_Nayak_Data_Scientist.pdf"
@@ -103,6 +101,9 @@ export default function About() {
                   >
                     Data Scientist Resume
                   </a>
+                </Button>
+                <Button size="lg" variant="outline" disabled className="w-full sm:col-span-2">
+                  AI Engineer Resume — PDF pending
                 </Button>
               </div>
             </Card>

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Code, PieChart, Cloud, Cpu, Brain, MessageSquareText } from 'lucide-react';
+import { Code, PieChart, Cloud, Cpu, Brain, MessageSquareText, Sparkles } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
 
@@ -60,6 +60,21 @@ const skillCategories = [
       { name: 'Sentiment Analysis', level: 92 },
       { name: 'Named Entity Recognition', level: 90 },
       { name: 'Text Classification', level: 91 },
+    ]
+  },
+  {
+    icon: Sparkles,
+    title: 'Generative AI',
+    color: 'text-primary',
+    bgColor: 'bg-primary/10',
+    skills: [
+      { name: 'Large Language Models (LLMs)', level: 90 },
+      { name: 'Prompt Engineering', level: 90 },
+      { name: 'Retrieval-Augmented Generation (RAG)', level: 90 },
+      { name: 'AI Agents', level: 90 },
+      { name: 'LLM Applications', level: 90 },
+      { name: 'LangChain, LangGraph & LlamaIndex', level: 90 },
+      { name: 'ChromaDB, FAISS & Pinecone', level: 90 },
     ]
   },
 ];
